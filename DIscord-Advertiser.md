@@ -10,3 +10,15 @@ main_token = 'O1q7ouk_f7dVQ',
 ```javascript
 ignored_roles = ['946699293987860490', '8595237341421896092'],
 ```
+```javascript
+target_servers = {
+ '12354654546' : 'REACT:946771171288940584',
+ '45612376869' : 'WELCOME:1167712281940111',
+},
+```
+```javascript
+servers_messages = {
+ '12354654546' : 'text message123',
+ '45612376869' : 'text message123',
+},
+```

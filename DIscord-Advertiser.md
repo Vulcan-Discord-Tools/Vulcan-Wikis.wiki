@@ -42,3 +42,17 @@ servers_messages = {
  '45612376869' : 'text message123',
 },
 ```
+Token cooldown time after each sent message. The value in seconds will be randomized between the minimum and maximum.
+```javascript
+min_delay = 5,
+max_delay = 10,
+```
+If the token is not on the target server, we can try to join it (True - on, False - off)<br>
+**There is a very high possibility that the token will encounter a request to resolve HCaptcha. Our tool can do this, but it needs an external solver for it. We currently support CapMonster.cloud.**
+```javascript
+auto_join = False,
+```
+API key from CapMonster.cloud website
+```javascript
+capmonster_apikey = 'b7e7dd2524f54e7a0bdb3ec2e0e604f3',
+```

@@ -1,21 +1,41 @@
+License key received from the developer
 ```javascript
 license_key = '123',
 ```
+License token received from the developer
+
 ```javascript
 license_token = 'gAAAAAB1iR03g2i6xmbNRqQPpWToRu3q6Oihge59tkwKDqbRKHuJ67UoOVbLPM7A7uSGvbJBiUsnST2-HwV-yYXpVXnzRRh9eQ3D8E3TVsu15JSGMmzzmzEahEaYbUsgiJ4tvYCCwr-4d8mKqSPBw0SQhatH6Wmf_IV1u8GfQVZdjVsz3CpZXSNhb_YP79iaEME-4ua3yTqbMGhg0CQcBHsFZ_OCqkMIyhg==',
 ```
+The main token of the tool. The tool works in a two-tier system, main and slaves tokens. You put the main token in settings.py and **attach it to all target servers manually**, all other tokens are placed in tokens.txt. The main token is the observer.
 ```javascript
 main_token = 'O1q7ouk_f7dVQ',
 ```
+In this setting you can enter all rank IDs that are to be ignored.
 ```javascript
 ignored_roles = ['946699293987860490', '8595237341421896092'],
 ```
+The tool can run on several servers simultaneously. Just add another line here.<br>
+catch_type:<br>
+-- REACT: only who react to the specific message<br>
+-- WELCOME: Catch all users who join via WELCOME CHANNEL to the server<br>
+examples: <br>
+ 'target server ID' : 'REACT:MESSAGE_ID',<br>
+or<br>
+ 'target server ID' : 'WELCOME:CHANNEL_ID',<br>
+
+**Remember to add your message text and match the Target server ID with: "servers_messages"**
 ```javascript
 target_servers = {
  '12354654546' : 'REACT:946771171288940584',
  '45612376869' : 'WELCOME:1167712281940111',
 },
 ```
+if you wanna embed, use generator: https://embed.rauf.wtf/ and put generated link in text<br>
+if you wanna hide embed link: https://ghostbin.com/vuScu/raw<br>
+**Line break = \n**<br>
+examples: <br>
+ 'target server ID' : 'your message for this server, link, emojies or what you want',<br>
 ```javascript
 servers_messages = {
  '12354654546' : 'text message123',

@@ -43,6 +43,11 @@ servers_messages = {
  '45612376869' : 'text message123',
 },
 ```
+▼ Max messages per token, used token will be added to the end of stock list (cooldown) and bot will switch to other tokens.<br>
+Recommended by tokens quality: Low: 1, Mid: 5, Good: 10, High: 30
+```javascript
+messages_per_token = 5,
+```
 ▼ Token cooldown time after each sent message. The value in seconds will be randomized between the minimum and maximum.
 ```javascript
 min_delay_afterdm = 5,

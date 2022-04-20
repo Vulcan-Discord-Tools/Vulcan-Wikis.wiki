@@ -49,7 +49,7 @@ min_delay_afterdm = 5,
 max_delay_afterdm = 10,
 ```
 ▼ If the token is not on the target server, we can try to join it (True - on, False - off)<br>
-**There is a very high possibility that the token will encounter a request to resolve HCaptcha. Our tool can do this, but it needs an external solver for it. We currently support CapMonster.cloud.**
+**There is a very high possibility that the token will encounter a request to resolve HCaptcha. Our tool can do this, but it needs an external solver for it. We currently support Anti-Captcha.com and CapMonster.cloud.**
 ```javascript
 auto_join = False,
 ```

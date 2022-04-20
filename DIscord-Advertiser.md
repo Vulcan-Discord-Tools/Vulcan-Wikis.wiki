@@ -7,7 +7,7 @@ license_key = '123',
 ```javascript
 license_token = 'gAAAAAB1iR03g2i6xmbNRqQPpWToRu3q6Oihge59tkwKDqbRKHuJ67UoOVbLPM7A7uSGvbJBiUsnST2-HwV-yYXpVXnzRRh9eQ3D8E3TVsu15JSGMmzzmzEahEaYbUsgiJ4tvYCCwr-4d8mKqSPBw0SQhatH6Wmf_IV1u8GfQVZdjVsz3CpZXSNhb_YP79iaEME-4ua3yTqbMGhg0CQcBHsFZ_OCqkMIyhg==',
 ```
-▼The main token of the tool. The tool works in a two-tier system, main and slaves tokens. You put the main token in settings.py and **attach it to all 
+▼The main Discord token of the tool. The tool works in a two-tier system, main and slaves tokens. You put the main token in settings.py and **attach it to all 
  target servers manually**, all other tokens are placed in tokens.txt. The main token is the observer.
 ```javascript
 main_token = 'O1q7ouk_f7dVQ',

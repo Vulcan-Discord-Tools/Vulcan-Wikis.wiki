@@ -12,7 +12,7 @@ license_token = 'gAAAAAB1iR03g2i6xmbNRqQPpWToRu3q6Oihge59tkwKDqbRKHuJ67UoOVbLPM7
 ```javascript
 main_token = 'O1q7ouk_f7dVQ',
 ```
-▼ In this setting you can enter all rank IDs that are to be ignored.
+▼ In this setting you can enter all servers rank IDs that are to be ignored.
 ```javascript
 ignored_roles = ['946699293987860490', '8595237341421896092'],
 ```

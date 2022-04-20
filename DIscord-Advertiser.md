@@ -61,3 +61,10 @@ captcha_provider = 'anti-captcha.com',
 ```javascript
 captcha_apikey = 'b7e7dd2524f54e7a0bdb3ec2e0e604f3',
 ```
+▼ We support rotation http/socks4/socks5 proxies if you want use proxies, you must remember that Discord have really good protect against proxies, like only few providers will work like: https://bit.ly/3JJpdcK
+<br> examples:
+```javascript
+proxy = None, - proxyless mode
+proxy = 'http://login:password@domain.com:1234', - auth domain proxy
+proxy = 'http://login:password@127.0.0.1:1234', - auth ip proxy
+```

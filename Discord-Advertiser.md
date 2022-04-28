@@ -20,10 +20,13 @@ The tool can run on several servers simultaneously. Just add another line here.<
 catch_type:<br>
 -- REACT: only who react to the specific message<br>
 -- WELCOME: Catch all users who join via WELCOME CHANNEL to the server<br>
+-- MENTION: Catch all users who will be mentioned in target channel id<br>
 examples: <br>
  'target server ID' : 'REACT:MESSAGE_ID',<br>
 or<br>
  'target server ID' : 'WELCOME:CHANNEL_ID',<br>
+or<br>
+ 'target server ID' : 'MENTION:CHANNEL_ID',<br>
 
 ▼ **Remember to add your message text and match the Target server ID with: "servers_messages"**
 ```javascript

@@ -69,6 +69,15 @@ max_delay_afterdm = 10,
 ```javascript
 auto_join = False,
 ```
+
+▼ Add invite links for all target servers
+```javascript
+servers_joinslink = {
+ '12354654546' : 'VP2UDXn',
+ '45612376869' : 'QW2UDrr',
+},
+```
+
 ▼ anti-captcha.com or capmonster.cloud
 ```javascript
 captcha_provider = 'anti-captcha.com',

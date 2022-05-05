@@ -22,19 +22,27 @@ catch_type:<br>
 -- WELCOME: Catch all users who join via WELCOME CHANNEL to the server<br>
 -- MENTION: Catch all users who will be mentioned in target channel id<br>
 examples: <br>
- 'target server ID' : 'REACT:MESSAGE_ID',<br>
+ 'target server ID' : ['REACT:MESSAGE_ID'],<br>
 or<br>
- 'target server ID' : 'WELCOME:CHANNEL_ID',<br>
+ 'target server ID' : ['WELCOME:CHANNEL_ID'],<br>
 or<br>
- 'target server ID' : 'MENTION:CHANNEL_ID',<br>
+ 'target server ID' : ['MENTION:CHANNEL_ID'],<br>
 
 ▼ **Remember to add your message text and match the Target server ID with: "servers_messages"**
 ```javascript
 target_servers = {
- '12354654546' : 'REACT:946771171288940584',
- '45612376869' : 'WELCOME:1167712281940111',
+ '12354654546' : ['REACT:946771171288940584'],
+ '45612376869' : ['WELCOME:1167712281940111'],
 },
 ```
+
+▼  you can also listen multiple catch events in the same server:
+```javascript
+target_servers = {
+ '12354654546' : ['REACT:946771171288940584', 'WELCOME:144353473234532'],
+},
+```
+
 if you wanna embed, use generator: https://embed.rauf.wtf/ and put generated link in text<br>
 if you wanna hide embed link: https://ghostbin.com/vuScu/raw<br>
 **Line break = \n**<br>

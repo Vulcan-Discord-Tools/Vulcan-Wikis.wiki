@@ -1,8 +1,0 @@
-- When using the tokens for spam, first join them in all servers (1server or 5 servers or 10+ servers) that you want to spam to and then start spamming or react on Emoji. If you join in one server and spam then on the next join you'll get captcha!
-- Always use proxy from Quality Providers!
-- If you are changing the name or the picture of the tokens with some tool and after that they are flagged, we're not responsible.
-- We're not responsible if some tokens get locked, flagged, banned because of lack of knowledge of how to use the tools you use properly and have poor proxies!
-- Always Check your tokens after you buy them.
-- We're don't have an obligation to teach you how to do mass dm. We're just selling tools, but we're trying to help as much as we can and when we have spare time.
-- We dont make Replacement or Refund after Discord made a BANWAWE !!
-- How to log in Discord account with a token : https://bit.ly/3N0fnVf
